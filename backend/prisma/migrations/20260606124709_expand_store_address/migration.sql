@@ -1,0 +1,5 @@
+-- AlterTable
+ALTER TABLE `store` MODIFY `address` VARCHAR(400) NOT NULL;
+
+-- AlterTable
+ALTER TABLE `user` MODIFY `role` ENUM('ADMIN', 'USER', 'STORE_OWNER') NOT NULL DEFAULT 'USER';
